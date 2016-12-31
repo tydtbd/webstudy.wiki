@@ -10,9 +10,10 @@
 * middle
 
 ## table
-top
-bottom
-middle
+* top
+* bottom
+* middle
 
-IE7=*display:inline;
-       *zoom:1;
+## IE7
+* display:inline;
+* zoom:1;
