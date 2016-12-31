@@ -7,6 +7,8 @@
 * [[HTML]]
 * [[CSS]]
 * [[반응형]]
+* [[Javascript]]
+* [[jQuery]]
 * [[LESS]]
 * [[git]]
 * [[에러코드]]
