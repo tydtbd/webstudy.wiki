@@ -1,7 +1,8 @@
 ##block 요소
+
 * <h1> ~ <h6>
-<p>
-<div>
+1. <p>
+1. <div>
 <ul>,<ol>,<li>
 <dl>,<dt>,<dd>
 <body>
